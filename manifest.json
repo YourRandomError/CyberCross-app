@@ -1,0 +1,20 @@
+{
+  "name": "SY0-701 CyberCross (Offline Ready)",
+  "short_name": "CyberCross",
+  "description": "Offline-capable CompTIA Security+ (SY0-701) crossword puzzle game with local save state and full Why/Why-Not exam debriefs.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

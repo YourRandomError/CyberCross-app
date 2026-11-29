@@ -1,0 +1,30 @@
+{
+  "name": "sy0-701-cybercross-offline",
+  "version": "1.1.0",
+  "description": "Offline-first CompTIA Security+ (SY0-701) Crossword & Exam Prep App",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.cybercross.sy0701.offline",
+    "productName": "SY0-701 CyberCross",
+    "files": [
+      "index.html",
+      "manifest.json",
+      "sw.js",
+      "icons/**/*",
+      "electron-main.js"
+    ],
+    "win": { "target": "nsis" },
+    "mac": { "target": "dmg" },
+    "linux": { "target": "AppImage" }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
